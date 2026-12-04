@@ -1,7 +1,7 @@
 {
-  "url": "https://hansen-this-bikes-rocket.trycloudflare.com",
-  "tunnel_url": "https://hansen-this-bikes-rocket.trycloudflare.com",
+  "url": "https://api.trycloudflare.com",
+  "tunnel_url": "https://api.trycloudflare.com",
   "lan_url": "http://192.168.20.95:5005",
-  "updated": "2026-12-05T02:32:12",
+  "updated": "2026-12-05T02:50:49",
   "service": "BRF Night Ops KPI"
 }
