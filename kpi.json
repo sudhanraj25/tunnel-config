@@ -1,7 +1,7 @@
 {
-  "url": "https://shows-terminology-cdna-begin.trycloudflare.com",
-  "tunnel_url": "https://shows-terminology-cdna-begin.trycloudflare.com",
+  "url": "https://stats-victoria-trigger-norm.trycloudflare.com",
+  "tunnel_url": "https://stats-victoria-trigger-norm.trycloudflare.com",
   "lan_url": "http://192.168.20.95:5005",
-  "updated": "2026-12-09T07:36:04",
+  "updated": "2026-12-09T07:40:50",
   "service": "BRF Night Ops KPI"
 }
