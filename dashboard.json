@@ -1,7 +1,7 @@
 {
-  "url": "https://blah-cluster-prescription-van.trycloudflare.com",
-  "tunnel_url": "https://blah-cluster-prescription-van.trycloudflare.com",
+  "url": "https://blades-arrow-experiments-strict.trycloudflare.com",
+  "tunnel_url": "https://blades-arrow-experiments-strict.trycloudflare.com",
   "lan_url": "http://192.168.50.11:5004",
-  "updated": "2026-12-14T00:37:37",
+  "updated": "2026-12-14T00:39:20",
   "service": "BRF Ops Live Dashboard"
 }
