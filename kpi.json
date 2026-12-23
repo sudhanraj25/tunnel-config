@@ -1,7 +1,7 @@
 {
-  "url": "https://ton-current-loads-buyers.trycloudflare.com",
-  "tunnel_url": "https://ton-current-loads-buyers.trycloudflare.com",
+  "url": "https://bids-use-lucky-supported.trycloudflare.com",
+  "tunnel_url": "https://bids-use-lucky-supported.trycloudflare.com",
   "lan_url": "http://192.168.20.95:5005",
-  "updated": "2026-12-23T22:08:10",
+  "updated": "2026-12-23T22:11:13",
   "service": "BRF Night Ops KPI"
 }
